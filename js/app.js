@@ -70,7 +70,7 @@
 
   $('start').onclick = () => setSound(true);
   $('bSound').onclick = () => setSound(!sound);
-  const modeLabel = () => $('bMode').textContent = demo ? 'Время: как в видео' : 'Время: моё';
+  const modeLabel = () => $('bMode').textContent = demo ? 'Время: как во время рестарта' : 'Время: моё';
   $('bMode').onclick = () => { demo = !demo; demoFrom = Date.now(); modeLabel(); sync(true); };
   modeLabel();
   const ratioLabel = () => $('bRatio').textContent = document.body.classList.contains('wide') ? 'Кадр: 16:9' : 'Кадр: весь экран';
